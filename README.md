@@ -17,7 +17,6 @@ Throughout my program, I have worked on projects involving:
 - Machine learning
 - Natural language processing
 - Computer vision
-- Deep learning
 - Robotics
 - AI applications
 - Data analysis
