@@ -10,7 +10,7 @@ My goal is to continue building practical AI systems while improving my skills i
 
 ## About Me
 
-I am currently studying Artificial Intelligence and working toward my degree at Houston Community College.
+I am currently studying Artificial Intelligence and working toward my degree at Houston City College.
 
 Throughout my program, I have worked on projects involving:
 
