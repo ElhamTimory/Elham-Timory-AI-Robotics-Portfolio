@@ -1,5 +1,3 @@
-# Elham-Timory-AI-Robotics-Portfolio
-
 # Elham Timory – AI & Robotics Portfolio
 
 Welcome to my AI and Robotics portfolio.
