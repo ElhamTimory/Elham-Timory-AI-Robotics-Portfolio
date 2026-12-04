@@ -2,7 +2,7 @@
 
 Welcome to my AI and Robotics portfolio.
 
-I am an Artificial Intelligence student at Houston Community College. This portfolio brings together projects and coursework I have completed while studying machine learning, natural language processing, computer vision, robotics, and applied AI.
+I am an Artificial Intelligence student at Houston City College. This portfolio brings together projects and coursework I have completed while studying machine learning, natural language processing, computer vision, robotics, and applied AI.
 
 My goal is to continue building practical AI systems while improving my skills in programming, model development, evaluation, and real-world AI applications.
 
