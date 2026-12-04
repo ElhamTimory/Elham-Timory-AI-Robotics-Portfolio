@@ -195,7 +195,7 @@ These projects have helped me become more comfortable working with different are
 [github.com/ElhamTimory](https://github.com/ElhamTimory)
 
 **LinkedIn:**  
-[LinkedIn Profile]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/elhamtimory?utm_source=share_via&utm_content=profile&utm_medium=member_android))
+[LinkedIn Profile](https://www.linkedin.com/in/elhamtimory)
 
 **Email:**  
 elham.timory83@gmail.com
